@@ -1,0 +1,12 @@
+# data and generated files
+*.nii
+*.nii.gz
+*.raw
+web/data/
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+results/raw/
+results/shots/
+results/log_*.txt
