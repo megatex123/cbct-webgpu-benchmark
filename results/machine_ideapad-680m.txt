@@ -1,0 +1,12 @@
+device: ideapad-680m
+date: 2026-12-01T20:26:06+08:00
+Linux inora 7.2.8-1-cachyos #1 SMP PREEMPT_DYNAMIC Sat, 26 Sep 2026 19:43:45 +0000 x86_64 GNU/Linux
+model name	: AMD Ryzen 7 7735HS with Radeon Graphics
+               total        used        free      shared  buff/cache   available
+Mem:            19Gi        15Gi       1.5Gi       184Mi       2.8Gi       3.7Gi
+04:00.0 VGA compatible controller: Advanced Micro Devices, Inc. [AMD/ATI] Rembrandt [Radeon 680M] (rev 0a)
+	apiVersion         = 1.4.354
+	deviceName         = AMD Radeon 680M (RADV REMBRANDT)
+	driverInfo         = Mesa 26.2.3-arch3.1
+power profile: performance
+on AC power: 1

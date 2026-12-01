@@ -1,0 +1,48 @@
+{
+ "device": "ideapad-680m",
+ "os": "Linux 7.2.8-1-cachyos",
+ "cpu": "AMD Ryzen 7 7735HS with Radeon Graphics",
+ "ramGB": 21,
+ "browser": "158.0.8127.88",
+ "flags": [
+  "--enable-unsafe-webgpu",
+  "--enable-features=Vulkan,WebGPUDeveloperFeatures",
+  "--ignore-gpu-blocklist",
+  "--enable-gpu-rasterization",
+  "--disable-gpu-vsync",
+  "--disable-frame-rate-limit",
+  "--disable-background-timer-throttling",
+  "--disable-renderer-backgrounding",
+  "--disable-backgrounding-occluded-windows"
+ ],
+ "cfg": {
+  "base": "http://127.0.0.1:8765",
+  "dur": 20,
+  "warmup": 2,
+  "reps": 3,
+  "apis": [
+   "webgl",
+   "webgpu"
+  ],
+  "steps": [
+   "0.5",
+   "1.0"
+  ],
+  "modes": [
+   "bone",
+   "teeth",
+   "mip"
+  ],
+  "scales": [
+   1,
+   0.75,
+   0.5
+  ],
+  "w": 1920,
+  "h": 1080,
+  "headless": false,
+  "out": "results",
+  "device": "ideapad-680m"
+ },
+ "started": "2026-12-01T12:26:11.262Z"
+}

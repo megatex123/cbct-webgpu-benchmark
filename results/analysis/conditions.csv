@@ -1,0 +1,181 @@
+device,api,volume,texture,scale,step,mode,gpu,dims,reps,fps,ft_med,ft_p95,ttfr,first_frame,tex_mb,rep_cv,interactive
+ideapad-680m,webgl,ToothFairy2F_001_0000,ToothFairy2F_001_0000_s0.5,0.5,0.5,bone,"ANGLE (AMD, AMD Radeon 680M (radeonsi rembrandt ACO), OpenGL ES 3.2)",256x256x131,3,120.48,8.3,9.2,78.1,32.4,8.59,0.0068798995995208645,True
+ideapad-680m,webgl,ToothFairy2F_001_0000,ToothFairy2F_001_0000_s0.5,0.5,0.5,mip,"ANGLE (AMD, AMD Radeon 680M (radeonsi rembrandt ACO), OpenGL ES 3.2)",256x256x131,3,153.85,6.5,7.7,83.1,35.9,8.59,0.06163190717076965,True
+ideapad-680m,webgl,ToothFairy2F_001_0000,ToothFairy2F_001_0000_s0.5,0.5,0.5,teeth,"ANGLE (AMD, AMD Radeon 680M (radeonsi rembrandt ACO), OpenGL ES 3.2)",256x256x131,3,131.58,7.6,8.6,98.8,50.1,8.59,0.0,True
+ideapad-680m,webgl,ToothFairy2F_001_0000,ToothFairy2F_001_0000_s0.5,0.5,1.0,bone,"ANGLE (AMD, AMD Radeon 680M (radeonsi rembrandt ACO), OpenGL ES 3.2)",256x256x131,3,222.22,4.5,5.5,79.4,33.1,8.59,0.024905099026986607,True
+ideapad-680m,webgl,ToothFairy2F_001_0000,ToothFairy2F_001_0000_s0.5,0.5,1.0,mip,"ANGLE (AMD, AMD Radeon 680M (radeonsi rembrandt ACO), OpenGL ES 3.2)",256x256x131,3,270.27,3.7,4.9,81.1,29.3,8.59,0.058788259378667204,True
+ideapad-680m,webgl,ToothFairy2F_001_0000,ToothFairy2F_001_0000_s0.5,0.5,1.0,teeth,"ANGLE (AMD, AMD Radeon 680M (radeonsi rembrandt ACO), OpenGL ES 3.2)",256x256x131,3,238.1,4.2,5.4,71.9,24.7,8.59,0.023806944461688906,True
+ideapad-680m,webgl,ToothFairy2F_001_0000,ToothFairy2F_001_0000_s0.75,0.75,0.5,bone,"ANGLE (AMD, AMD Radeon 680M (radeonsi rembrandt ACO), OpenGL ES 3.2)",384x384x196,3,83.33,12.0,13.2,142.8,75.0,28.9,0.027878393683586328,True
+ideapad-680m,webgl,ToothFairy2F_001_0000,ToothFairy2F_001_0000_s0.75,0.75,0.5,mip,"ANGLE (AMD, AMD Radeon 680M (radeonsi rembrandt ACO), OpenGL ES 3.2)",384x384x196,3,102.04,9.8,11.4,170.0,93.0,28.9,0.017315364897996302,True
+ideapad-680m,webgl,ToothFairy2F_001_0000,ToothFairy2F_001_0000_s0.75,0.75,0.5,teeth,"ANGLE (AMD, AMD Radeon 680M (radeonsi rembrandt ACO), OpenGL ES 3.2)",384x384x196,3,89.29,11.2,12.5,138.4,64.4,28.9,0.026885198010884646,True
+ideapad-680m,webgl,ToothFairy2F_001_0000,ToothFairy2F_001_0000_s0.75,0.75,1.0,bone,"ANGLE (AMD, AMD Radeon 680M (radeonsi rembrandt ACO), OpenGL ES 3.2)",384x384x196,3,147.06,6.8,8.0,124.3,50.9,28.9,0.08025233563316589,True
+ideapad-680m,webgl,ToothFairy2F_001_0000,ToothFairy2F_001_0000_s0.75,0.75,1.0,mip,"ANGLE (AMD, AMD Radeon 680M (radeonsi rembrandt ACO), OpenGL ES 3.2)",384x384x196,3,181.82,5.5,6.9,136.9,65.1,28.9,0.03683740946337717,True
+ideapad-680m,webgl,ToothFairy2F_001_0000,ToothFairy2F_001_0000_s0.75,0.75,1.0,teeth,"ANGLE (AMD, AMD Radeon 680M (radeonsi rembrandt ACO), OpenGL ES 3.2)",384x384x196,3,172.41,5.8,6.2,135.1,65.0,28.9,0.0892646335932972,True
+ideapad-680m,webgl,ToothFairy2F_001_0000,ToothFairy2F_001_0000_s1,1.0,0.5,bone,"ANGLE (AMD, AMD Radeon 680M (radeonsi rembrandt ACO), OpenGL ES 3.2)",512x512x262,3,60.24,16.6,17.4,289.6,170.4,68.68,0.01031613895963651,True
+ideapad-680m,webgl,ToothFairy2F_001_0000,ToothFairy2F_001_0000_s1,1.0,0.5,mip,"ANGLE (AMD, AMD Radeon 680M (radeonsi rembrandt ACO), OpenGL ES 3.2)",512x512x262,3,70.42,14.2,15.3,331.7,197.1,68.68,0.014810801776129248,True
+ideapad-680m,webgl,ToothFairy2F_001_0000,ToothFairy2F_001_0000_s1,1.0,0.5,teeth,"ANGLE (AMD, AMD Radeon 680M (radeonsi rembrandt ACO), OpenGL ES 3.2)",512x512x262,3,64.1,15.6,16.5,262.9,140.6,68.68,0.03886247558454194,True
+ideapad-680m,webgl,ToothFairy2F_001_0000,ToothFairy2F_001_0000_s1,1.0,1.0,bone,"ANGLE (AMD, AMD Radeon 680M (radeonsi rembrandt ACO), OpenGL ES 3.2)",512x512x262,3,107.53,9.3,10.5,256.8,123.2,68.68,0.043064899798422436,True
+ideapad-680m,webgl,ToothFairy2F_001_0000,ToothFairy2F_001_0000_s1,1.0,1.0,mip,"ANGLE (AMD, AMD Radeon 680M (radeonsi rembrandt ACO), OpenGL ES 3.2)",512x512x262,3,123.46,8.1,9.1,300.6,166.6,68.68,0.007090293923140914,True
+ideapad-680m,webgl,ToothFairy2F_001_0000,ToothFairy2F_001_0000_s1,1.0,1.0,teeth,"ANGLE (AMD, AMD Radeon 680M (radeonsi rembrandt ACO), OpenGL ES 3.2)",512x512x262,3,112.36,8.9,10.0,259.5,131.1,68.68,0.006446903223241213,True
+ideapad-680m,webgl,ToothFairy2P_061_0000,ToothFairy2P_061_0000_s0.5,0.5,0.5,bone,"ANGLE (AMD, AMD Radeon 680M (radeonsi rembrandt ACO), OpenGL ES 3.2)",185x185x84,3,172.41,5.8,7.1,68.6,39.2,2.87,0.06914531536430721,True
+ideapad-680m,webgl,ToothFairy2P_061_0000,ToothFairy2P_061_0000_s0.5,0.5,0.5,mip,"ANGLE (AMD, AMD Radeon 680M (radeonsi rembrandt ACO), OpenGL ES 3.2)",185x185x84,3,227.27,4.4,5.5,51.5,20.3,2.87,0.02274231007607298,True
+ideapad-680m,webgl,ToothFairy2P_061_0000,ToothFairy2P_061_0000_s0.5,0.5,0.5,teeth,"ANGLE (AMD, AMD Radeon 680M (radeonsi rembrandt ACO), OpenGL ES 3.2)",185x185x84,3,188.68,5.3,6.7,59.2,27.6,2.87,0.03149863051916855,True
+ideapad-680m,webgl,ToothFairy2P_061_0000,ToothFairy2P_061_0000_s0.5,0.5,1.0,bone,"ANGLE (AMD, AMD Radeon 680M (radeonsi rembrandt ACO), OpenGL ES 3.2)",185x185x84,3,303.03,3.3,4.3,56.2,26.5,2.87,0.06627033881319959,True
+ideapad-680m,webgl,ToothFairy2P_061_0000,ToothFairy2P_061_0000_s0.5,0.5,1.0,mip,"ANGLE (AMD, AMD Radeon 680M (radeonsi rembrandt ACO), OpenGL ES 3.2)",185x185x84,3,416.67,2.4,3.4,53.8,22.0,2.87,0.023410646668536823,True
+ideapad-680m,webgl,ToothFairy2P_061_0000,ToothFairy2P_061_0000_s0.5,0.5,1.0,teeth,"ANGLE (AMD, AMD Radeon 680M (radeonsi rembrandt ACO), OpenGL ES 3.2)",185x185x84,3,322.58,3.1,4.1,52.1,20.9,2.87,0.05972231458603254,True
+ideapad-680m,webgl,ToothFairy2P_061_0000,ToothFairy2P_061_0000_s0.75,0.75,0.5,bone,"ANGLE (AMD, AMD Radeon 680M (radeonsi rembrandt ACO), OpenGL ES 3.2)",278x278x127,3,114.94,8.7,9.9,102.8,48.0,9.82,0.025743463455345752,True
+ideapad-680m,webgl,ToothFairy2P_061_0000,ToothFairy2P_061_0000_s0.75,0.75,0.5,mip,"ANGLE (AMD, AMD Radeon 680M (radeonsi rembrandt ACO), OpenGL ES 3.2)",278x278x127,3,153.85,6.5,7.7,105.5,49.5,9.82,0.0861164240285618,True
+ideapad-680m,webgl,ToothFairy2P_061_0000,ToothFairy2P_061_0000_s0.75,0.75,0.5,teeth,"ANGLE (AMD, AMD Radeon 680M (radeonsi rembrandt ACO), OpenGL ES 3.2)",278x278x127,3,120.48,8.3,9.3,97.6,44.3,9.82,0.02036337865801503,True
+ideapad-680m,webgl,ToothFairy2P_061_0000,ToothFairy2P_061_0000_s0.75,0.75,1.0,bone,"ANGLE (AMD, AMD Radeon 680M (radeonsi rembrandt ACO), OpenGL ES 3.2)",278x278x127,3,208.33,4.8,6.3,97.4,46.5,9.82,0.02085165633687599,True
+ideapad-680m,webgl,ToothFairy2P_061_0000,ToothFairy2P_061_0000_s0.75,0.75,1.0,mip,"ANGLE (AMD, AMD Radeon 680M (radeonsi rembrandt ACO), OpenGL ES 3.2)",278x278x127,3,294.12,3.4,3.6,80.2,30.2,9.82,0.08698247744939713,True
+ideapad-680m,webgl,ToothFairy2P_061_0000,ToothFairy2P_061_0000_s0.75,0.75,1.0,teeth,"ANGLE (AMD, AMD Radeon 680M (radeonsi rembrandt ACO), OpenGL ES 3.2)",278x278x127,3,222.22,4.5,5.5,80.9,36.8,9.82,0.07052855534626289,True
+ideapad-680m,webgl,ToothFairy2P_061_0000,ToothFairy2P_061_0000_s1,1.0,0.5,bone,"ANGLE (AMD, AMD Radeon 680M (radeonsi rembrandt ACO), OpenGL ES 3.2)",370x370x169,3,86.21,11.6,12.9,134.1,71.8,23.14,0.04407267480339308,True
+ideapad-680m,webgl,ToothFairy2P_061_0000,ToothFairy2P_061_0000_s1,1.0,0.5,mip,"ANGLE (AMD, AMD Radeon 680M (radeonsi rembrandt ACO), OpenGL ES 3.2)",370x370x169,3,112.36,8.9,9.9,151.8,90.4,23.14,0.017025298334881853,True
+ideapad-680m,webgl,ToothFairy2P_061_0000,ToothFairy2P_061_0000_s1,1.0,0.5,teeth,"ANGLE (AMD, AMD Radeon 680M (radeonsi rembrandt ACO), OpenGL ES 3.2)",370x370x169,3,94.34,10.6,11.9,120.8,56.0,23.14,0.04225053558801101,True
+ideapad-680m,webgl,ToothFairy2P_061_0000,ToothFairy2P_061_0000_s1,1.0,1.0,bone,"ANGLE (AMD, AMD Radeon 680M (radeonsi rembrandt ACO), OpenGL ES 3.2)",370x370x169,3,158.73,6.3,7.7,113.0,50.0,23.14,0.04979836781658683,True
+ideapad-680m,webgl,ToothFairy2P_061_0000,ToothFairy2P_061_0000_s1,1.0,1.0,mip,"ANGLE (AMD, AMD Radeon 680M (radeonsi rembrandt ACO), OpenGL ES 3.2)",370x370x169,3,208.33,4.8,5.9,126.2,63.6,23.14,0.05340736926245129,True
+ideapad-680m,webgl,ToothFairy2P_061_0000,ToothFairy2P_061_0000_s1,1.0,1.0,teeth,"ANGLE (AMD, AMD Radeon 680M (radeonsi rembrandt ACO), OpenGL ES 3.2)",370x370x169,3,169.49,5.9,7.2,115.5,49.7,23.14,0.03744523254393352,True
+ideapad-680m,webgl,ToothFairy2P_237_0000,ToothFairy2P_237_0000_s0.5,0.5,0.5,bone,"ANGLE (AMD, AMD Radeon 680M (radeonsi rembrandt ACO), OpenGL ES 3.2)",185x185x84,3,178.57,5.6,6.9,61.4,28.5,2.87,1.949338794930238e-16,True
+ideapad-680m,webgl,ToothFairy2P_237_0000,ToothFairy2P_237_0000_s0.5,0.5,0.5,mip,"ANGLE (AMD, AMD Radeon 680M (radeonsi rembrandt ACO), OpenGL ES 3.2)",185x185x84,3,250.0,4.0,5.2,55.5,23.7,2.87,0.05010801188427007,True
+ideapad-680m,webgl,ToothFairy2P_237_0000,ToothFairy2P_237_0000_s0.5,0.5,0.5,teeth,"ANGLE (AMD, AMD Radeon 680M (radeonsi rembrandt ACO), OpenGL ES 3.2)",185x185x84,3,192.31,5.2,6.5,59.0,29.6,2.87,0.049210311054634484,True
+ideapad-680m,webgl,ToothFairy2P_237_0000,ToothFairy2P_237_0000_s0.5,0.5,1.0,bone,"ANGLE (AMD, AMD Radeon 680M (radeonsi rembrandt ACO), OpenGL ES 3.2)",185x185x84,3,322.58,3.1,4.2,58.2,26.9,2.87,0.05064452478185039,True
+ideapad-680m,webgl,ToothFairy2P_237_0000,ToothFairy2P_237_0000_s0.5,0.5,1.0,mip,"ANGLE (AMD, AMD Radeon 680M (radeonsi rembrandt ACO), OpenGL ES 3.2)",185x185x84,3,434.78,2.3,2.5,51.4,21.3,2.87,0.024387115931887995,True
+ideapad-680m,webgl,ToothFairy2P_237_0000,ToothFairy2P_237_0000_s0.5,0.5,1.0,teeth,"ANGLE (AMD, AMD Radeon 680M (radeonsi rembrandt ACO), OpenGL ES 3.2)",185x185x84,3,344.83,2.9,3.9,57.5,26.6,2.87,0.03450390055825713,True
+ideapad-680m,webgl,ToothFairy2P_237_0000,ToothFairy2P_237_0000_s0.75,0.75,0.5,bone,"ANGLE (AMD, AMD Radeon 680M (radeonsi rembrandt ACO), OpenGL ES 3.2)",278x278x126,3,123.46,8.1,9.9,98.8,50.3,9.74,0.055020284743062045,True
+ideapad-680m,webgl,ToothFairy2P_237_0000,ToothFairy2P_237_0000_s0.75,0.75,0.5,mip,"ANGLE (AMD, AMD Radeon 680M (radeonsi rembrandt ACO), OpenGL ES 3.2)",278x278x126,3,161.29,6.2,7.7,86.6,36.7,9.74,0.07125368107216577,True
+ideapad-680m,webgl,ToothFairy2P_237_0000,ToothFairy2P_237_0000_s0.75,0.75,0.5,teeth,"ANGLE (AMD, AMD Radeon 680M (radeonsi rembrandt ACO), OpenGL ES 3.2)",278x278x126,3,125.0,8.0,9.1,106.3,45.6,9.74,0.049628108059125035,True
+ideapad-680m,webgl,ToothFairy2P_237_0000,ToothFairy2P_237_0000_s0.75,0.75,1.0,bone,"ANGLE (AMD, AMD Radeon 680M (radeonsi rembrandt ACO), OpenGL ES 3.2)",278x278x126,3,217.39,4.6,5.5,96.2,43.0,9.74,0.05330931551651329,True
+ideapad-680m,webgl,ToothFairy2P_237_0000,ToothFairy2P_237_0000_s0.75,0.75,1.0,mip,"ANGLE (AMD, AMD Radeon 680M (radeonsi rembrandt ACO), OpenGL ES 3.2)",278x278x126,3,277.78,3.6,4.8,91.6,42.3,9.74,0.0,True
+ideapad-680m,webgl,ToothFairy2P_237_0000,ToothFairy2P_237_0000_s0.75,0.75,1.0,teeth,"ANGLE (AMD, AMD Radeon 680M (radeonsi rembrandt ACO), OpenGL ES 3.2)",278x278x126,3,227.27,4.4,5.4,89.1,38.8,9.74,0.04124048583968619,True
+ideapad-680m,webgl,ToothFairy2P_237_0000,ToothFairy2P_237_0000_s1,1.0,0.5,bone,"ANGLE (AMD, AMD Radeon 680M (radeonsi rembrandt ACO), OpenGL ES 3.2)",370x370x168,3,90.91,11.0,12.3,143.2,78.8,23.0,0.02817616077142162,True
+ideapad-680m,webgl,ToothFairy2P_237_0000,ToothFairy2P_237_0000_s1,1.0,0.5,mip,"ANGLE (AMD, AMD Radeon 680M (radeonsi rembrandt ACO), OpenGL ES 3.2)",370x370x168,3,113.64,8.8,9.7,134.4,68.1,23.0,0.067723681961254,True
+ideapad-680m,webgl,ToothFairy2P_237_0000,ToothFairy2P_237_0000_s1,1.0,0.5,teeth,"ANGLE (AMD, AMD Radeon 680M (radeonsi rembrandt ACO), OpenGL ES 3.2)",370x370x168,3,94.34,10.6,11.9,153.3,92.7,23.0,0.04290918338642568,True
+ideapad-680m,webgl,ToothFairy2P_237_0000,ToothFairy2P_237_0000_s1,1.0,1.0,bone,"ANGLE (AMD, AMD Radeon 680M (radeonsi rembrandt ACO), OpenGL ES 3.2)",370x370x168,3,175.44,5.7,6.2,132.1,69.7,23.0,0.08246547634762644,True
+ideapad-680m,webgl,ToothFairy2P_237_0000,ToothFairy2P_237_0000_s1,1.0,1.0,mip,"ANGLE (AMD, AMD Radeon 680M (radeonsi rembrandt ACO), OpenGL ES 3.2)",370x370x168,3,208.33,4.8,5.9,118.1,47.1,23.0,0.05340736926245129,True
+ideapad-680m,webgl,ToothFairy2P_237_0000,ToothFairy2P_237_0000_s1,1.0,1.0,teeth,"ANGLE (AMD, AMD Radeon 680M (radeonsi rembrandt ACO), OpenGL ES 3.2)",370x370x168,3,185.19,5.4,5.7,127.5,66.7,23.0,0.05036989956624993,True
+ideapad-680m,webgl,ToothFairy2P_414_0000,ToothFairy2P_414_0000_s0.5,0.5,0.5,bone,"ANGLE (AMD, AMD Radeon 680M (radeonsi rembrandt ACO), OpenGL ES 3.2)",192x160x84,3,212.77,4.7,5.6,53.8,24.2,2.58,0.052085223342634955,True
+ideapad-680m,webgl,ToothFairy2P_414_0000,ToothFairy2P_414_0000_s0.5,0.5,0.5,mip,"ANGLE (AMD, AMD Radeon 680M (radeonsi rembrandt ACO), OpenGL ES 3.2)",192x160x84,3,270.27,3.7,5.1,63.1,32.0,2.58,0.015322733907944062,True
+ideapad-680m,webgl,ToothFairy2P_414_0000,ToothFairy2P_414_0000_s0.5,0.5,0.5,teeth,"ANGLE (AMD, AMD Radeon 680M (radeonsi rembrandt ACO), OpenGL ES 3.2)",192x160x84,3,227.27,4.4,5.5,58.2,26.3,2.58,0.049079452918949065,True
+ideapad-680m,webgl,ToothFairy2P_414_0000,ToothFairy2P_414_0000_s0.5,0.5,1.0,bone,"ANGLE (AMD, AMD Radeon 680M (radeonsi rembrandt ACO), OpenGL ES 3.2)",192x160x84,3,370.37,2.7,3.7,59.8,28.7,2.58,0.03707252207840151,True
+ideapad-680m,webgl,ToothFairy2P_414_0000,ToothFairy2P_414_0000_s0.5,0.5,1.0,mip,"ANGLE (AMD, AMD Radeon 680M (radeonsi rembrandt ACO), OpenGL ES 3.2)",192x160x84,3,476.19,2.1,3.0,47.6,16.9,2.58,0.0,True
+ideapad-680m,webgl,ToothFairy2P_414_0000,ToothFairy2P_414_0000_s0.5,0.5,1.0,teeth,"ANGLE (AMD, AMD Radeon 680M (radeonsi rembrandt ACO), OpenGL ES 3.2)",192x160x84,3,400.0,2.5,3.5,53.2,17.1,2.58,0.022487330469187865,True
+ideapad-680m,webgl,ToothFairy2P_414_0000,ToothFairy2P_414_0000_s0.75,0.75,0.5,bone,"ANGLE (AMD, AMD Radeon 680M (radeonsi rembrandt ACO), OpenGL ES 3.2)",287x241x127,3,140.85,7.1,8.3,90.5,40.8,8.78,0.01596817721277279,True
+ideapad-680m,webgl,ToothFairy2P_414_0000,ToothFairy2P_414_0000_s0.75,0.75,0.5,mip,"ANGLE (AMD, AMD Radeon 680M (radeonsi rembrandt ACO), OpenGL ES 3.2)",287x241x127,3,185.19,5.4,6.8,103.6,53.2,8.78,0.06419359217041756,True
+ideapad-680m,webgl,ToothFairy2P_414_0000,ToothFairy2P_414_0000_s0.75,0.75,0.5,teeth,"ANGLE (AMD, AMD Radeon 680M (radeonsi rembrandt ACO), OpenGL ES 3.2)",287x241x127,3,149.25,6.7,7.9,111.8,62.2,8.78,0.04535525288311897,True
+ideapad-680m,webgl,ToothFairy2P_414_0000,ToothFairy2P_414_0000_s0.75,0.75,1.0,bone,"ANGLE (AMD, AMD Radeon 680M (radeonsi rembrandt ACO), OpenGL ES 3.2)",287x241x127,3,250.0,4.0,5.2,82.7,31.9,8.78,0.02986764063578603,True
+ideapad-680m,webgl,ToothFairy2P_414_0000,ToothFairy2P_414_0000_s0.75,0.75,1.0,mip,"ANGLE (AMD, AMD Radeon 680M (radeonsi rembrandt ACO), OpenGL ES 3.2)",287x241x127,3,322.58,3.1,4.1,76.8,27.3,8.78,0.03892779772362096,True
+ideapad-680m,webgl,ToothFairy2P_414_0000,ToothFairy2P_414_0000_s0.75,0.75,1.0,teeth,"ANGLE (AMD, AMD Radeon 680M (radeonsi rembrandt ACO), OpenGL ES 3.2)",287x241x127,3,263.16,3.8,5.1,79.1,29.1,8.78,0.0,True
+ideapad-680m,webgl,ToothFairy2P_414_0000,ToothFairy2P_414_0000_s1,1.0,0.5,bone,"ANGLE (AMD, AMD Radeon 680M (radeonsi rembrandt ACO), OpenGL ES 3.2)",383x321x169,3,106.38,9.4,10.6,117.2,57.0,20.78,0.03185797191579076,True
+ideapad-680m,webgl,ToothFairy2P_414_0000,ToothFairy2P_414_0000_s1,1.0,0.5,mip,"ANGLE (AMD, AMD Radeon 680M (radeonsi rembrandt ACO), OpenGL ES 3.2)",383x321x169,3,131.58,7.6,8.6,141.3,78.6,20.78,0.060871902956264275,True
+ideapad-680m,webgl,ToothFairy2P_414_0000,ToothFairy2P_414_0000_s1,1.0,0.5,teeth,"ANGLE (AMD, AMD Radeon 680M (radeonsi rembrandt ACO), OpenGL ES 3.2)",383x321x169,3,109.89,9.1,10.3,154.3,88.3,20.78,0.050320407710256504,True
+ideapad-680m,webgl,ToothFairy2P_414_0000,ToothFairy2P_414_0000_s1,1.0,1.0,bone,"ANGLE (AMD, AMD Radeon 680M (radeonsi rembrandt ACO), OpenGL ES 3.2)",383x321x169,3,188.68,5.3,6.6,108.8,48.6,20.78,0.011036818564212642,True
+ideapad-680m,webgl,ToothFairy2P_414_0000,ToothFairy2P_414_0000_s1,1.0,1.0,mip,"ANGLE (AMD, AMD Radeon 680M (radeonsi rembrandt ACO), OpenGL ES 3.2)",383x321x169,3,232.56,4.3,5.3,115.1,56.5,20.78,0.013645177147879136,True
+ideapad-680m,webgl,ToothFairy2P_414_0000,ToothFairy2P_414_0000_s1,1.0,1.0,teeth,"ANGLE (AMD, AMD Radeon 680M (radeonsi rembrandt ACO), OpenGL ES 3.2)",383x321x169,3,200.0,5.0,6.1,112.4,49.7,20.78,0.022487330469187865,True
+ideapad-680m,webgl,ToothFairy2P_548_0000,ToothFairy2P_548_0000_s0.5,0.5,0.5,bone,"ANGLE (AMD, AMD Radeon 680M (radeonsi rembrandt ACO), OpenGL ES 3.2)",185x186x84,3,169.49,5.9,7.3,59.2,27.5,2.89,0.07061193151362423,True
+ideapad-680m,webgl,ToothFairy2P_548_0000,ToothFairy2P_548_0000_s0.5,0.5,0.5,mip,"ANGLE (AMD, AMD Radeon 680M (radeonsi rembrandt ACO), OpenGL ES 3.2)",185x186x84,3,232.56,4.3,5.3,56.9,22.5,2.89,0.07396430473770728,True
+ideapad-680m,webgl,ToothFairy2P_548_0000,ToothFairy2P_548_0000_s0.5,0.5,0.5,teeth,"ANGLE (AMD, AMD Radeon 680M (radeonsi rembrandt ACO), OpenGL ES 3.2)",185x186x84,3,185.19,5.4,6.7,50.3,20.3,2.89,0.07428680719415161,True
+ideapad-680m,webgl,ToothFairy2P_548_0000,ToothFairy2P_548_0000_s0.5,0.5,1.0,bone,"ANGLE (AMD, AMD Radeon 680M (radeonsi rembrandt ACO), OpenGL ES 3.2)",185x186x84,3,303.03,3.3,4.6,53.5,17.9,2.89,0.0662703388131996,True
+ideapad-680m,webgl,ToothFairy2P_548_0000,ToothFairy2P_548_0000_s0.5,0.5,1.0,mip,"ANGLE (AMD, AMD Radeon 680M (radeonsi rembrandt ACO), OpenGL ES 3.2)",185x186x84,3,416.67,2.4,3.3,59.7,26.4,2.89,0.08156006613513134,True
+ideapad-680m,webgl,ToothFairy2P_548_0000,ToothFairy2P_548_0000_s0.5,0.5,1.0,teeth,"ANGLE (AMD, AMD Radeon 680M (radeonsi rembrandt ACO), OpenGL ES 3.2)",185x186x84,3,322.58,3.1,4.3,59.3,26.4,2.89,0.0190288568931368,True
+ideapad-680m,webgl,ToothFairy2P_548_0000,ToothFairy2P_548_0000_s0.75,0.75,0.5,bone,"ANGLE (AMD, AMD Radeon 680M (radeonsi rembrandt ACO), OpenGL ES 3.2)",278x278x126,3,112.36,8.9,10.0,94.2,40.9,9.74,0.017025298334881853,True
+ideapad-680m,webgl,ToothFairy2P_548_0000,ToothFairy2P_548_0000_s0.75,0.75,0.5,mip,"ANGLE (AMD, AMD Radeon 680M (radeonsi rembrandt ACO), OpenGL ES 3.2)",278x278x126,3,156.25,6.4,7.7,97.6,42.7,9.74,0.04757848231750026,True
+ideapad-680m,webgl,ToothFairy2P_548_0000,ToothFairy2P_548_0000_s0.75,0.75,0.5,teeth,"ANGLE (AMD, AMD Radeon 680M (radeonsi rembrandt ACO), OpenGL ES 3.2)",278x278x126,3,120.48,8.3,9.3,99.6,45.5,9.74,0.012034242361535306,True
+ideapad-680m,webgl,ToothFairy2P_548_0000,ToothFairy2P_548_0000_s0.75,0.75,1.0,bone,"ANGLE (AMD, AMD Radeon 680M (radeonsi rembrandt ACO), OpenGL ES 3.2)",278x278x126,3,208.33,4.8,5.9,85.1,31.2,9.74,0.011858774901194911,True
+ideapad-680m,webgl,ToothFairy2P_548_0000,ToothFairy2P_548_0000_s0.75,0.75,1.0,mip,"ANGLE (AMD, AMD Radeon 680M (radeonsi rembrandt ACO), OpenGL ES 3.2)",278x278x126,3,270.27,3.7,4.8,82.4,36.4,9.74,0.06726410903180104,True
+ideapad-680m,webgl,ToothFairy2P_548_0000,ToothFairy2P_548_0000_s0.75,0.75,1.0,teeth,"ANGLE (AMD, AMD Radeon 680M (radeonsi rembrandt ACO), OpenGL ES 3.2)",278x278x126,3,222.22,4.5,5.5,98.4,45.0,9.74,0.024905099026986607,True
+ideapad-680m,webgl,ToothFairy2P_548_0000,ToothFairy2P_548_0000_s1,1.0,0.5,bone,"ANGLE (AMD, AMD Radeon 680M (radeonsi rembrandt ACO), OpenGL ES 3.2)",370x371x168,3,86.21,11.6,12.8,151.9,82.2,23.06,0.022413153300095787,True
+ideapad-680m,webgl,ToothFairy2P_548_0000,ToothFairy2P_548_0000_s1,1.0,0.5,mip,"ANGLE (AMD, AMD Radeon 680M (radeonsi rembrandt ACO), OpenGL ES 3.2)",370x371x168,3,125.0,8.0,8.4,146.7,88.4,23.06,0.041234801359617254,True
+ideapad-680m,webgl,ToothFairy2P_548_0000,ToothFairy2P_548_0000_s1,1.0,0.5,teeth,"ANGLE (AMD, AMD Radeon 680M (radeonsi rembrandt ACO), OpenGL ES 3.2)",370x371x168,3,92.59,10.8,12.1,144.7,79.4,23.06,0.019006300268400562,True
+ideapad-680m,webgl,ToothFairy2P_548_0000,ToothFairy2P_548_0000_s1,1.0,1.0,bone,"ANGLE (AMD, AMD Radeon 680M (radeonsi rembrandt ACO), OpenGL ES 3.2)",370x371x168,3,156.25,6.4,7.7,131.9,66.8,23.06,0.08168079829277772,True
+ideapad-680m,webgl,ToothFairy2P_548_0000,ToothFairy2P_548_0000_s1,1.0,1.0,mip,"ANGLE (AMD, AMD Radeon 680M (radeonsi rembrandt ACO), OpenGL ES 3.2)",370x371x168,3,208.33,4.8,5.9,120.6,56.3,23.06,0.03131377736299497,True
+ideapad-680m,webgl,ToothFairy2P_548_0000,ToothFairy2P_548_0000_s1,1.0,1.0,teeth,"ANGLE (AMD, AMD Radeon 680M (radeonsi rembrandt ACO), OpenGL ES 3.2)",370x371x168,3,181.82,5.5,5.8,128.2,66.1,23.06,0.0851882881946877,True
+ideapad-680m,webgpu,ToothFairy2F_001_0000,ToothFairy2F_001_0000_s0.5,0.5,0.5,bone,amd rdna-2,256x256x131,3,125.0,8.0,8.4,94.9,46.5,8.59,0.0748824373113403,True
+ideapad-680m,webgpu,ToothFairy2F_001_0000,ToothFairy2F_001_0000_s0.5,0.5,0.5,mip,amd rdna-2,256x256x131,3,161.29,6.2,7.2,99.8,47.2,8.59,0.08638560494096417,True
+ideapad-680m,webgpu,ToothFairy2F_001_0000,ToothFairy2F_001_0000_s0.5,0.5,0.5,teeth,amd rdna-2,256x256x131,3,142.86,7.0,7.6,103.6,55.5,8.59,0.016194252858030875,True
+ideapad-680m,webgpu,ToothFairy2F_001_0000,ToothFairy2F_001_0000_s0.5,0.5,1.0,bone,amd rdna-2,256x256x131,3,217.39,4.6,5.1,99.4,49.1,8.59,0.012733341553360273,True
+ideapad-680m,webgpu,ToothFairy2F_001_0000,ToothFairy2F_001_0000_s0.5,0.5,1.0,mip,amd rdna-2,256x256x131,3,256.41,3.9,4.6,91.6,42.7,8.59,0.014554476385669682,True
+ideapad-680m,webgpu,ToothFairy2F_001_0000,ToothFairy2F_001_0000_s0.5,0.5,1.0,teeth,amd rdna-2,256x256x131,3,222.22,4.5,4.8,94.8,49.8,8.59,0.05455278134075205,True
+ideapad-680m,webgpu,ToothFairy2F_001_0000,ToothFairy2F_001_0000_s0.75,0.75,0.5,bone,amd rdna-2,384x384x196,3,89.29,11.2,11.9,159.3,92.0,28.9,0.0490848329178502,True
+ideapad-680m,webgpu,ToothFairy2F_001_0000,ToothFairy2F_001_0000_s0.75,0.75,0.5,mip,amd rdna-2,384x384x196,3,106.38,9.4,10.0,145.7,76.5,28.9,0.02180773776403634,True
+ideapad-680m,webgpu,ToothFairy2F_001_0000,ToothFairy2F_001_0000_s0.75,0.75,0.5,teeth,amd rdna-2,384x384x196,3,96.15,10.4,11.0,136.9,69.9,28.9,0.03006950136040056,True
+ideapad-680m,webgpu,ToothFairy2F_001_0000,ToothFairy2F_001_0000_s0.75,0.75,1.0,bone,amd rdna-2,384x384x196,3,151.52,6.6,7.2,140.8,69.5,28.9,0.06628149564576169,True
+ideapad-680m,webgpu,ToothFairy2F_001_0000,ToothFairy2F_001_0000_s0.75,0.75,1.0,mip,amd rdna-2,384x384x196,3,175.44,5.7,6.1,139.1,68.6,28.9,0.019804566568085786,True
+ideapad-680m,webgpu,ToothFairy2F_001_0000,ToothFairy2F_001_0000_s0.75,0.75,1.0,teeth,amd rdna-2,384x384x196,3,172.41,5.8,6.4,154.6,83.7,28.9,0.02887035056154115,True
+ideapad-680m,webgpu,ToothFairy2F_001_0000,ToothFairy2F_001_0000_s1,1.0,0.5,bone,amd rdna-2,512x512x262,3,63.69,15.7,16.7,275.7,150.8,68.68,0.020050584856914737,True
+ideapad-680m,webgpu,ToothFairy2F_001_0000,ToothFairy2F_001_0000_s1,1.0,0.5,mip,amd rdna-2,512x512x262,3,76.92,13.0,14.0,243.9,123.5,68.68,0.03129592029263792,True
+ideapad-680m,webgpu,ToothFairy2F_001_0000,ToothFairy2F_001_0000_s1,1.0,0.5,teeth,amd rdna-2,512x512x262,3,68.97,14.5,15.4,252.2,130.2,68.68,0.05324778295244622,True
+ideapad-680m,webgpu,ToothFairy2F_001_0000,ToothFairy2F_001_0000_s1,1.0,1.0,bone,amd rdna-2,512x512x262,3,109.89,9.1,9.6,235.6,109.9,68.68,0.02467202571696989,True
+ideapad-680m,webgpu,ToothFairy2F_001_0000,ToothFairy2F_001_0000_s1,1.0,1.0,mip,amd rdna-2,512x512x262,3,135.14,7.4,8.3,242.0,109.5,68.68,0.04178781932687864,True
+ideapad-680m,webgpu,ToothFairy2F_001_0000,ToothFairy2F_001_0000_s1,1.0,1.0,teeth,amd rdna-2,512x512x262,3,121.95,8.2,8.9,247.9,128.4,68.68,0.024909777154870076,True
+ideapad-680m,webgpu,ToothFairy2P_061_0000,ToothFairy2P_061_0000_s0.5,0.5,0.5,bone,amd rdna-2,185x185x84,3,169.49,5.9,6.9,73.2,39.4,2.87,0.05496677278245494,True
+ideapad-680m,webgpu,ToothFairy2P_061_0000,ToothFairy2P_061_0000_s0.5,0.5,0.5,mip,amd rdna-2,185x185x84,3,217.39,4.6,5.1,66.8,35.8,2.87,0.012733341553360273,True
+ideapad-680m,webgpu,ToothFairy2P_061_0000,ToothFairy2P_061_0000_s0.5,0.5,0.5,teeth,amd rdna-2,185x185x84,3,175.44,5.7,6.1,68.3,37.0,2.87,0.0175532955344466,True
+ideapad-680m,webgpu,ToothFairy2P_061_0000,ToothFairy2P_061_0000_s0.5,0.5,1.0,bone,amd rdna-2,185x185x84,3,263.16,3.8,4.6,74.7,42.3,2.87,0.11392016595240302,True
+ideapad-680m,webgpu,ToothFairy2P_061_0000,ToothFairy2P_061_0000_s0.5,0.5,1.0,mip,amd rdna-2,185x185x84,3,344.83,2.9,3.7,72.0,39.1,2.87,0.10498461480614746,True
+ideapad-680m,webgpu,ToothFairy2P_061_0000,ToothFairy2P_061_0000_s0.5,0.5,1.0,teeth,amd rdna-2,185x185x84,3,285.71,3.5,4.0,66.1,35.2,2.87,0.01682943282997239,True
+ideapad-680m,webgpu,ToothFairy2P_061_0000,ToothFairy2P_061_0000_s0.75,0.75,0.5,bone,amd rdna-2,278x278x127,3,119.05,8.4,9.4,113.4,61.6,9.82,0.023806944461688906,True
+ideapad-680m,webgpu,ToothFairy2P_061_0000,ToothFairy2P_061_0000_s0.75,0.75,0.5,mip,amd rdna-2,278x278x127,3,169.49,5.9,7.0,108.6,58.7,9.82,0.025549766599651236,True
+ideapad-680m,webgpu,ToothFairy2P_061_0000,ToothFairy2P_061_0000_s0.75,0.75,0.5,teeth,amd rdna-2,278x278x127,3,123.46,8.1,8.5,104.8,53.3,9.82,0.06929522606984216,True
+ideapad-680m,webgpu,ToothFairy2P_061_0000,ToothFairy2P_061_0000_s0.75,0.75,1.0,bone,amd rdna-2,278x278x127,3,208.33,4.8,5.8,102.4,48.1,9.82,0.04201784274034957,True
+ideapad-680m,webgpu,ToothFairy2P_061_0000,ToothFairy2P_061_0000_s0.75,0.75,1.0,mip,amd rdna-2,278x278x127,3,263.16,3.8,4.5,102.6,51.9,9.82,0.0571612082096516,True
+ideapad-680m,webgpu,ToothFairy2P_061_0000,ToothFairy2P_061_0000_s0.75,0.75,1.0,teeth,amd rdna-2,278x278x127,3,217.39,4.6,5.1,100.8,51.8,9.82,0.02440077174445115,True
+ideapad-680m,webgpu,ToothFairy2P_061_0000,ToothFairy2P_061_0000_s1,1.0,0.5,bone,amd rdna-2,370x370x169,3,87.72,11.4,12.2,144.6,79.2,23.14,0.032277208587343675,True
+ideapad-680m,webgpu,ToothFairy2P_061_0000,ToothFairy2P_061_0000_s1,1.0,0.5,mip,amd rdna-2,370x370x169,3,121.95,8.2,8.9,142.9,75.4,23.14,0.0,True
+ideapad-680m,webgpu,ToothFairy2P_061_0000,ToothFairy2P_061_0000_s1,1.0,0.5,teeth,amd rdna-2,370x370x169,3,96.15,10.4,11.0,135.5,72.5,23.14,0.0056260677947224886,True
+ideapad-680m,webgpu,ToothFairy2P_061_0000,ToothFairy2P_061_0000_s1,1.0,1.0,bone,amd rdna-2,370x370x169,3,156.25,6.4,7.2,120.1,56.5,23.14,0.05883662167543999,True
+ideapad-680m,webgpu,ToothFairy2P_061_0000,ToothFairy2P_061_0000_s1,1.0,1.0,mip,amd rdna-2,370x370x169,3,212.77,4.7,5.4,130.2,66.7,23.14,0.021285993532129056,True
+ideapad-680m,webgpu,ToothFairy2P_061_0000,ToothFairy2P_061_0000_s1,1.0,1.0,teeth,amd rdna-2,370x370x169,3,169.49,5.9,6.5,143.7,77.5,23.14,0.025549766599651236,True
+ideapad-680m,webgpu,ToothFairy2P_237_0000,ToothFairy2P_237_0000_s0.5,0.5,0.5,bone,amd rdna-2,185x185x84,3,172.41,5.8,6.4,70.5,39.3,2.87,0.0,True
+ideapad-680m,webgpu,ToothFairy2P_237_0000,ToothFairy2P_237_0000_s0.5,0.5,0.5,mip,amd rdna-2,185x185x84,3,217.39,4.6,5.0,74.0,36.3,2.87,0.025847990301005288,True
+ideapad-680m,webgpu,ToothFairy2P_237_0000,ToothFairy2P_237_0000_s0.5,0.5,0.5,teeth,amd rdna-2,185x185x84,3,185.19,5.4,6.1,77.6,46.2,2.87,0.045949463225976934,True
+ideapad-680m,webgpu,ToothFairy2P_237_0000,ToothFairy2P_237_0000_s0.5,0.5,1.0,bone,amd rdna-2,185x185x84,3,285.71,3.5,4.1,72.1,39.7,2.87,0.01682943282997239,True
+ideapad-680m,webgpu,ToothFairy2P_237_0000,ToothFairy2P_237_0000_s0.5,0.5,1.0,mip,amd rdna-2,185x185x84,3,344.83,2.9,3.9,66.2,37.6,2.87,0.0,True
+ideapad-680m,webgpu,ToothFairy2P_237_0000,ToothFairy2P_237_0000_s0.5,0.5,1.0,teeth,amd rdna-2,185x185x84,3,285.71,3.5,3.9,66.6,32.2,2.87,0.09848011470941918,True
+ideapad-680m,webgpu,ToothFairy2P_237_0000,ToothFairy2P_237_0000_s0.75,0.75,0.5,bone,amd rdna-2,278x278x126,3,121.95,8.2,8.8,104.2,50.3,9.74,0.024909777154870076,True
+ideapad-680m,webgpu,ToothFairy2P_237_0000,ToothFairy2P_237_0000_s0.75,0.75,0.5,mip,amd rdna-2,278x278x126,3,166.67,6.0,7.1,100.7,49.6,9.74,0.05411988973037258,True
+ideapad-680m,webgpu,ToothFairy2P_237_0000,ToothFairy2P_237_0000_s0.75,0.75,0.5,teeth,amd rdna-2,278x278x126,3,126.58,7.9,8.4,99.8,47.4,9.74,0.06779732799852067,True
+ideapad-680m,webgpu,ToothFairy2P_237_0000,ToothFairy2P_237_0000_s0.75,0.75,1.0,bone,amd rdna-2,278x278x126,3,217.39,4.6,5.3,98.0,49.4,9.74,0.01235746232872855,True
+ideapad-680m,webgpu,ToothFairy2P_237_0000,ToothFairy2P_237_0000_s0.75,0.75,1.0,mip,amd rdna-2,278x278x126,3,263.16,3.8,4.4,95.4,42.0,9.74,0.026324746190275295,True
+ideapad-680m,webgpu,ToothFairy2P_237_0000,ToothFairy2P_237_0000_s0.75,0.75,1.0,teeth,amd rdna-2,278x278x126,3,222.22,4.5,5.1,100.2,54.3,9.74,0.022224725056617704,True
+ideapad-680m,webgpu,ToothFairy2P_237_0000,ToothFairy2P_237_0000_s1,1.0,0.5,bone,amd rdna-2,370x370x168,3,89.29,11.2,12.4,158.0,99.7,23.0,0.04371240279150142,True
+ideapad-680m,webgpu,ToothFairy2P_237_0000,ToothFairy2P_237_0000_s1,1.0,0.5,mip,amd rdna-2,370x370x168,3,121.95,8.2,8.8,123.8,58.9,23.0,0.020599691529653345,True
+ideapad-680m,webgpu,ToothFairy2P_237_0000,ToothFairy2P_237_0000_s1,1.0,0.5,teeth,amd rdna-2,370x370x168,3,96.15,10.4,10.9,133.7,69.5,23.0,0.019713923799309647,True
+ideapad-680m,webgpu,ToothFairy2P_237_0000,ToothFairy2P_237_0000_s1,1.0,1.0,bone,amd rdna-2,370x370x168,3,166.67,6.0,7.0,127.6,65.2,23.0,0.04139784351403201,True
+ideapad-680m,webgpu,ToothFairy2P_237_0000,ToothFairy2P_237_0000_s1,1.0,1.0,mip,amd rdna-2,370x370x168,3,212.77,4.7,5.6,130.6,66.5,23.0,0.031965421664706825,True
+ideapad-680m,webgpu,ToothFairy2P_237_0000,ToothFairy2P_237_0000_s1,1.0,1.0,teeth,amd rdna-2,370x370x168,3,169.49,5.9,6.7,125.3,60.1,23.0,0.016930679216340477,True
+ideapad-680m,webgpu,ToothFairy2P_414_0000,ToothFairy2P_414_0000_s0.5,0.5,0.5,bone,amd rdna-2,192x160x84,3,212.77,4.7,5.5,74.2,47.2,2.58,0.0,True
+ideapad-680m,webgpu,ToothFairy2P_414_0000,ToothFairy2P_414_0000_s0.5,0.5,0.5,mip,amd rdna-2,192x160x84,3,250.0,4.0,4.8,66.8,35.0,2.58,0.014202863188829334,True
+ideapad-680m,webgpu,ToothFairy2P_414_0000,ToothFairy2P_414_0000_s0.5,0.5,0.5,teeth,amd rdna-2,192x160x84,3,217.39,4.6,5.2,71.3,38.6,2.58,0.02440077174445115,True
+ideapad-680m,webgpu,ToothFairy2P_414_0000,ToothFairy2P_414_0000_s0.5,0.5,1.0,bone,amd rdna-2,192x160x84,3,312.5,3.2,3.9,70.3,40.7,2.58,0.07687940600824009,True
+ideapad-680m,webgpu,ToothFairy2P_414_0000,ToothFairy2P_414_0000_s0.5,0.5,1.0,mip,amd rdna-2,192x160x84,3,333.33,3.0,3.7,66.0,34.6,2.58,0.09756012362606983,True
+ideapad-680m,webgpu,ToothFairy2P_414_0000,ToothFairy2P_414_0000_s0.5,0.5,1.0,teeth,amd rdna-2,192x160x84,3,333.33,3.0,3.8,66.9,36.7,2.58,0.09756012362606983,True
+ideapad-680m,webgpu,ToothFairy2P_414_0000,ToothFairy2P_414_0000_s0.75,0.75,0.5,bone,amd rdna-2,287x241x127,3,142.86,7.0,7.6,89.2,42.3,8.78,0.0,True
+ideapad-680m,webgpu,ToothFairy2P_414_0000,ToothFairy2P_414_0000_s0.75,0.75,0.5,mip,amd rdna-2,287x241x127,3,175.44,5.7,6.1,114.6,65.8,8.78,0.010029073643550806,True
+ideapad-680m,webgpu,ToothFairy2P_414_0000,ToothFairy2P_414_0000_s0.75,0.75,0.5,teeth,amd rdna-2,287x241x127,3,149.25,6.7,7.6,97.4,45.3,8.78,0.02253345715217293,True
+ideapad-680m,webgpu,ToothFairy2P_414_0000,ToothFairy2P_414_0000_s0.75,0.75,1.0,bone,amd rdna-2,287x241x127,3,217.39,4.6,4.8,100.7,54.1,8.78,0.08248222324662097,True
+ideapad-680m,webgpu,ToothFairy2P_414_0000,ToothFairy2P_414_0000_s0.75,0.75,1.0,mip,amd rdna-2,287x241x127,3,285.71,3.5,4.0,97.2,47.8,8.78,0.01682943282997239,True
+ideapad-680m,webgpu,ToothFairy2P_414_0000,ToothFairy2P_414_0000_s0.75,0.75,1.0,teeth,amd rdna-2,287x241x127,3,285.71,3.5,4.7,98.7,50.7,8.78,0.06130375640139646,True
+ideapad-680m,webgpu,ToothFairy2P_414_0000,ToothFairy2P_414_0000_s1,1.0,0.5,bone,amd rdna-2,383x321x169,3,108.7,9.2,9.8,144.6,88.1,20.78,0.006236726202122271,True
+ideapad-680m,webgpu,ToothFairy2P_414_0000,ToothFairy2P_414_0000_s1,1.0,0.5,mip,amd rdna-2,383x321x169,3,142.86,7.0,7.6,132.7,74.0,20.78,0.008161432175758905,True
+ideapad-680m,webgpu,ToothFairy2P_414_0000,ToothFairy2P_414_0000_s1,1.0,0.5,teeth,amd rdna-2,383x321x169,3,120.48,8.3,9.2,148.5,90.9,20.78,0.0,True
+ideapad-680m,webgpu,ToothFairy2P_414_0000,ToothFairy2P_414_0000_s1,1.0,1.0,bone,amd rdna-2,383x321x169,3,181.82,5.5,6.0,134.5,66.9,20.78,0.12490828191372594,True
+ideapad-680m,webgpu,ToothFairy2P_414_0000,ToothFairy2P_414_0000_s1,1.0,1.0,mip,amd rdna-2,383x321x169,3,222.22,4.5,4.9,125.1,66.6,20.78,0.034589387189311496,True
+ideapad-680m,webgpu,ToothFairy2P_414_0000,ToothFairy2P_414_0000_s1,1.0,1.0,teeth,amd rdna-2,383x321x169,3,212.77,4.7,5.6,128.6,70.8,20.78,0.0121323072327225,True
+ideapad-680m,webgpu,ToothFairy2P_548_0000,ToothFairy2P_548_0000_s0.5,0.5,0.5,bone,amd rdna-2,185x186x84,3,166.67,6.0,7.0,78.8,44.8,2.89,0.033341154375020006,True
+ideapad-680m,webgpu,ToothFairy2P_548_0000,ToothFairy2P_548_0000_s0.5,0.5,0.5,mip,amd rdna-2,185x186x84,3,217.39,4.6,5.1,80.0,48.9,2.89,0.02440077174445115,True
+ideapad-680m,webgpu,ToothFairy2P_548_0000,ToothFairy2P_548_0000_s0.5,0.5,0.5,teeth,amd rdna-2,185x186x84,3,172.41,5.8,6.2,72.6,42.1,2.89,0.025971221814274806,True
+ideapad-680m,webgpu,ToothFairy2P_548_0000,ToothFairy2P_548_0000_s0.5,0.5,1.0,bone,amd rdna-2,185x186x84,3,277.78,3.6,4.4,67.9,34.3,2.89,0.04558533659833099,True
+ideapad-680m,webgpu,ToothFairy2P_548_0000,ToothFairy2P_548_0000_s0.5,0.5,1.0,mip,amd rdna-2,185x186x84,3,344.83,2.9,3.9,71.0,36.9,2.89,0.038072127626262074,True
+ideapad-680m,webgpu,ToothFairy2P_548_0000,ToothFairy2P_548_0000_s0.5,0.5,1.0,teeth,amd rdna-2,185x186x84,3,303.03,3.3,4.0,67.0,33.3,2.89,0.017856777072458318,True
+ideapad-680m,webgpu,ToothFairy2P_548_0000,ToothFairy2P_548_0000_s0.75,0.75,0.5,bone,amd rdna-2,278x278x126,3,114.94,8.7,9.6,122.8,71.9,9.74,0.06234960708465593,True
+ideapad-680m,webgpu,ToothFairy2P_548_0000,ToothFairy2P_548_0000_s0.75,0.75,0.5,mip,amd rdna-2,278x278x126,3,158.73,6.3,7.2,102.4,50.7,9.74,0.04731788434732723,True
+ideapad-680m,webgpu,ToothFairy2P_548_0000,ToothFairy2P_548_0000_s0.75,0.75,0.5,teeth,amd rdna-2,278x278x126,3,123.46,8.1,8.5,102.4,51.6,9.74,0.018685250413032903,True
+ideapad-680m,webgpu,ToothFairy2P_548_0000,ToothFairy2P_548_0000_s0.75,0.75,1.0,bone,amd rdna-2,278x278x126,3,208.33,4.8,5.9,97.6,42.6,9.74,0.034627447845283064,True
+ideapad-680m,webgpu,ToothFairy2P_548_0000,ToothFairy2P_548_0000_s0.75,0.75,1.0,mip,amd rdna-2,278x278x126,3,263.16,3.8,4.5,101.6,52.2,9.74,0.06781924774285912,True
+ideapad-680m,webgpu,ToothFairy2P_548_0000,ToothFairy2P_548_0000_s0.75,0.75,1.0,teeth,amd rdna-2,278x278x126,3,217.39,4.6,5.1,105.9,54.5,9.74,0.02440077174445115,True
+ideapad-680m,webgpu,ToothFairy2P_548_0000,ToothFairy2P_548_0000_s1,1.0,0.5,bone,amd rdna-2,370x371x168,3,86.96,11.5,12.2,125.3,62.0,23.06,0.0,True
+ideapad-680m,webgpu,ToothFairy2P_548_0000,ToothFairy2P_548_0000_s1,1.0,0.5,mip,amd rdna-2,370x371x168,3,121.95,8.2,9.3,164.6,94.1,23.06,0.04662428351368534,True
+ideapad-680m,webgpu,ToothFairy2P_548_0000,ToothFairy2P_548_0000_s1,1.0,0.5,teeth,amd rdna-2,370x371x168,3,95.24,10.5,11.2,131.8,67.4,23.06,0.01953848985349741,True
+ideapad-680m,webgpu,ToothFairy2P_548_0000,ToothFairy2P_548_0000_s1,1.0,1.0,bone,amd rdna-2,370x371x168,3,156.25,6.4,7.3,126.2,63.4,23.06,0.05268786539946938,True
+ideapad-680m,webgpu,ToothFairy2P_548_0000,ToothFairy2P_548_0000_s1,1.0,1.0,mip,amd rdna-2,370x371x168,3,208.33,4.8,5.8,129.4,63.4,23.06,0.012217888542976677,True
+ideapad-680m,webgpu,ToothFairy2P_548_0000,ToothFairy2P_548_0000_s1,1.0,1.0,teeth,amd rdna-2,370x371x168,3,169.49,5.9,6.7,124.7,61.7,23.06,0.025549766599651236,True
