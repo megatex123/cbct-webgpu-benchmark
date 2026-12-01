@@ -11,7 +11,7 @@
 #      bash run_experiment.sh --analyze-only
 #
 #  Options
-#    --data DIR        folder with CBCT .nii/.nii.gz files (searched recursively)
+#    --data DIR        folder with CBCT .nii/.nii.gz/.mha files (searched recursively)
 #    --synthetic       use the built-in synthetic jaw phantom instead of real data
 #    --quick           short smoke test (synthetic, 1 rep, 3 s per run)
 #    --device NAME     label for this machine in the results (default: hostname)
@@ -146,6 +146,26 @@ def synthetic_phantom(shape=(320, 320, 200)):
     return vol, (0.3, 0.3, 0.3)
 
 
+def load_volume(path):
+    """Return (array indexed [x, y, z] in HU, spacing (sx, sy, sz) in mm).
+    NIfTI via nibabel; MetaImage (.mha/.mhd, used by ToothFairy2 nnU-Net
+    releases) and NRRD via SimpleITK."""
+    low = path.lower()
+    if low.endswith((".nii", ".nii.gz")):
+        import nibabel as nib
+        img = nib.load(path)
+        vol = np.asarray(img.dataobj, dtype=np.float32)
+        if vol.ndim == 4:
+            vol = vol[..., 0]
+        return vol, tuple(float(z) for z in img.header.get_zooms()[:3])
+    import SimpleITK as sitk
+    img = sitk.ReadImage(path)
+    arr = sitk.GetArrayFromImage(img).astype(np.float32)  # [z, y, x]
+    if arr.ndim == 4:
+        arr = arr[..., 0]
+    return arr.transpose(2, 1, 0), tuple(float(z) for z in img.GetSpacing()[:3])
+
+
 def save(out_dir, name, vol, spacing, scale, src):
     u8 = to_uint8(vol)
     X, Y, Z = u8.shape
@@ -163,7 +183,7 @@ def save(out_dir, name, vol, spacing, scale, src):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--in", dest="inp", help="folder with .nii/.nii.gz CBCT volumes (searched recursively)")
+    ap.add_argument("--in", dest="inp", help="folder with .nii/.nii.gz/.mha CBCT volumes (searched recursively)")
     ap.add_argument("--out", required=True)
     ap.add_argument("--scales", nargs="+", type=float, default=[1.0, 0.75, 0.5])
     ap.add_argument("--max", type=int, default=10, help="max number of volumes")
@@ -178,13 +198,14 @@ def main():
         for s in a.scales:
             metas.append(save(a.out, "phantom", resample(vol, s), sp, s, "synthetic"))
     else:
-        import nibabel as nib
-        files = sorted(glob.glob(os.path.join(a.inp, "**", "*.nii*"), recursive=True))
+        exts = ("*.nii", "*.nii.gz", "*.mha", "*.mhd", "*.nrrd")
+        files = sorted({f for e in exts
+                        for f in glob.glob(os.path.join(a.inp, "**", e), recursive=True)})
         # ToothFairy folders also hold label maps; keep only image volumes
         files = [f for f in files if not any(k in os.path.relpath(f, a.inp).lower()
                                              for k in ("label", "seg", "mask"))]
         if not files:
-            sys.exit(f"No .nii/.nii.gz volumes found under {a.inp}")
+            sys.exit(f"No .nii/.nii.gz/.mha/.mhd/.nrrd volumes found under {a.inp}")
         # spread the selection across the sorted list (different sizes/scanners)
         if len(files) > a.max:
             idx = np.linspace(0, len(files) - 1, a.max).round().astype(int)
@@ -192,11 +213,7 @@ def main():
         for f in files:
             name = os.path.basename(f).split(".")[0].replace(" ", "_")
             print(f"Loading {f}")
-            img = nib.load(f)
-            vol = np.asarray(img.dataobj, dtype=np.float32)
-            if vol.ndim == 4:
-                vol = vol[..., 0]
-            sp = img.header.get_zooms()[:3]
+            vol, sp = load_volume(f)
             for s in a.scales:
                 metas.append(save(a.out, name, resample(vol, s), sp, s, os.path.basename(f)))
 
@@ -1065,10 +1082,10 @@ if [[ ! -x .venv/bin/python ]]; then
   python3 -m venv .venv || die "python3-venv missing: sudo apt install python3-venv"
 fi
 PY="$WORKDIR/.venv/bin/python"
-if ! "$PY" -c "import numpy, scipy, nibabel, pandas, matplotlib, skimage, tabulate" 2>/dev/null; then
+if ! "$PY" -c "import numpy, scipy, nibabel, SimpleITK, pandas, matplotlib, skimage, tabulate" 2>/dev/null; then
   say "Installing Python packages"
   "$PY" -m pip install -q --upgrade pip
-  "$PY" -m pip install -q numpy scipy nibabel pandas matplotlib scikit-image tabulate
+  "$PY" -m pip install -q numpy scipy nibabel SimpleITK pandas matplotlib scikit-image tabulate
 fi
 if [[ $ANALYZE_ONLY -eq 0 ]]; then
   if [[ ! -d node_modules/playwright ]]; then
